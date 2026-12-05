@@ -3,18 +3,21 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="PS2 Store: busca inteligente de jogos e arquivos de PlayStation 2 para Windows, Linux e Android.">
-    <meta name="theme-color" content="#080b18">
-    <title>PS2 Store — Encontre. Redescubra. Jogue.</title>
+    <meta name="description" content="OmegaPs2Store: busca inteligente de jogos e arquivos de PlayStation 2 para Windows, Linux e Android.">
+    <meta name="theme-color" content="#0a0a0d">
+    <meta property="og:title" content="OmegaPs2Store — Encontre. Redescubra. Jogue.">
+    <meta property="og:description" content="Pesquise jogos e arquivos de PlayStation 2 com uma busca inteligente, gratuita e multiplataforma.">
+    <meta property="og:image" content="https://omegaps2store.github.io/assets/ps2store-logo.png">
+    <title>OmegaPs2Store — Encontre. Redescubra. Jogue.</title>
     <link rel="icon" href="assets/favicon.png" type="image/png">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
   </head>
   <body>
     <a class="skip" href="#main">Pular para o conteúdo</a>
-    <header>
-      <nav class="wrap" aria-label="Navegação principal">
-        <a class="brand" href="#"><img src="assets/ps2store-logo.png" alt="">PS2 Store</a>
-        <div class="links">
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#main"><span class="omega" aria-hidden="true">Ω</span><span>Omega<span class="red">Ps2Store</span></span></a>
+        <nav aria-label="Navegação principal">
           <a href="#recursos">Recursos</a>
           <a href="#downloads">Downloads</a>
           <a href="#como-usar">Como usar</a>
@@ -31,115 +34,152 @@
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect height="14" rx="4" width="20" x="2" y="5"/><path d="m10 9 6 3-6 3z" fill="currentColor" stroke="none"/></svg>
             </a>
           </div>
-        </div>
-      </nav>
+        </nav>
+      </div>
     </header>
     <main id="main">
-      <div class="hero">
-        <div class="wrap">
-          <div>
-            <div class="eyebrow">Gratuito • Windows • Linux • Android</div>
-            <h1>Encontre.<br><span>Redescubra.</span><br>Jogue.</h1>
-            <p class="lead">Pesquise jogos e arquivos de PlayStation 2 com uma busca inteligente e uma interface multiplataforma de código aberto.</p>
-            <div class="buttons">
-              <a class="btn" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases/download/v2.0.1/PS2Store-Windows.zip">↓ Windows</a>
-              <a class="btn" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases/download/v2.0.1/PS2Store-Linux.tar.gz">↓ Linux</a>
-              <a class="btn" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases/download/v2.0.1/PS2Store-Android.apk">↓ Android</a>
-              <a class="btn alt" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile">GitHub ↗</a>
-            </div>
-            <div class="checks">✓ Busca inteligente &nbsp; ✓ Código aberto &nbsp; ✓ Multiplataforma</div>
+      <section class="hero container">
+        <div class="hero-copy">
+          <div class="eyebrow">VERSÃO 2.0.1 • WINDOWS • LINUX • ANDROID</div>
+          <h1>Encontre.<br><span class="gradient">Redescubra.</span><br>Jogue.</h1>
+          <p>Pesquise jogos e arquivos de PlayStation 2 com uma busca inteligente e uma interface gratuita, multiplataforma e de código aberto.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/JulianoHOmega/OmegaPs2Store/releases/download/v2.0.1/PS2Store-Windows.zip">↓ Baixar Windows</a>
+            <a class="button primary" href="https://github.com/JulianoHOmega/OmegaPs2Store/releases/download/v2.0.1/PS2Store-Linux.zip">↓ Baixar Linux</a>
+            <a class="button primary" href="https://github.com/JulianoHOmega/OmegaPs2Store/releases/download/v2.0.1/PS2Store-Android-APK.zip">↓ Baixar Android</a>
+            <a class="button secondary" href="https://github.com/JulianoHOmega/OmegaPs2Store">GitHub ↗</a>
           </div>
-          <img src="assets/ps2store-logo.png" alt="Ícone PS2 Store, controle e disco em azul e roxo">
+          <div class="hero-notes"><span>✓ Busca inteligente</span><span>✓ Código aberto</span><span>✓ Multiplataforma</span></div>
         </div>
-      </div>
-      <div class="strip">PLAYSTATION 2 ✦ BUSCA INTELIGENTE ✦ MULTIPLATAFORMA ✦ OPEN SOURCE</div>
-      <section id="recursos" class="wrap">
-        <div class="eyebrow">O que a PS2 Store oferece</div>
-        <h2>Menos tempo procurando.<br>Mais praticidade.</h2>
-        <div class="grid">
-          <article class="card">
-            <span class="symbol">⌕</span><h3>Busca inteligente</h3><p>Encontre títulos mesmo com pequenas diferenças na digitação.</p>
-            <div class="example">gos of war → God of War</div>
+        <div class="hero-visual">
+          <div class="visual-glow" aria-hidden="true"></div>
+          <img src="assets/ps2store-logo.png" alt="Logotipo OmegaPs2Store: símbolo ômega prateado, controle e disco com iluminação vermelha" width="1024" height="1024">
+        </div>
+      </section>
+      <section class="strip" aria-label="Características">
+        <div class="container strip-inner">
+          <span>PLAYSTATION 2</span><span class="dot">✦</span><span>BUSCA INTELIGENTE</span><span class="dot">✦</span><span>MULTIPLATAFORMA</span><span class="dot">✦</span><span>OPEN SOURCE</span>
+        </div>
+      </section>
+      <section id="recursos" class="section container">
+        <div class="section-heading">
+          <span class="kicker">O QUE O OMEGAPS2STORE OFERECE</span>
+          <h2>Menos tempo procurando.<br><span class="muted">Mais praticidade.</span></h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">⌕</div>
+            <h3>Busca inteligente</h3>
+            <p>Encontre títulos mesmo com pequenas diferenças na digitação.</p><div class="example">gos of war → God of War</div>
           </article>
-          <article class="card">
-            <span class="symbol">⇩</span><h3>Links de download</h3><p>Acesse links diretos quando disponíveis ou visite a página da fonte externa.</p>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">⇩</div>
+            <h3>Links de download</h3>
+            <p>Acesse links diretos quando disponíveis ou visite a página da fonte externa.</p>
           </article>
-          <article class="card">
-            <span class="symbol">▣</span><h3>Multiplataforma</h3><p>Use a PS2 Store no Windows, Linux ou Android.</p>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">▣</div>
+            <h3>Multiplataforma</h3>
+            <p>Use o OmegaPs2Store no Windows, Linux ou Android.</p>
           </article>
-          <article class="card">
-            <span class="symbol">◫</span><h3>Interface prática</h3><p>Pesquise pelo nome e consulte os resultados encontrados.</p>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">◫</div>
+            <h3>Interface prática</h3>
+            <p>Pesquise pelo nome e consulte os resultados encontrados.</p>
           </article>
-          <article class="card">
-            <span class="symbol">◎</span><h3>Pesquisa online</h3><p>Consulte fontes externas pela internet.</p>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">◎</div>
+            <h3>Pesquisa online</h3>
+            <p>Consulte fontes externas pela internet.</p>
           </article>
-          <article class="card">
-            <span class="symbol">⌘</span><h3>Código aberto</h3><p>Conheça o código e colabore pelo GitHub.</p>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">⌘</div>
+            <h3>Código aberto</h3>
+            <p>Conheça o código e colabore pelo GitHub.</p>
           </article>
         </div>
       </section>
-      <section class="band" id="downloads">
-        <div class="wrap">
-          <div class="eyebrow">Versão 2.0.1</div>
-          <h2>Escolha seu sistema.</h2><p>Downloads do aplicativo diretamente do GitHub.</p>
-          <div class="grid">
-            <article class="card">
-              <span class="symbol">⊞</span><h3>Windows</h3><p>Extraia o ZIP e execute o aplicativo. Mantenha os arquivos juntos.</p><a class="btn" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases/download/v2.0.1/PS2Store-Windows.zip">↓ Baixar Windows</a>
-            </article>
-            <article class="card">
-              <span class="symbol">⌘</span><h3>Linux</h3><p>Extraia o TAR.GZ e execute o aplicativo ou use o instalador incluído, quando disponível.</p><a class="btn" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases/download/v2.0.1/PS2Store-Linux.tar.gz">↓ Baixar Linux</a>
-            </article>
-            <article class="card">
-              <span class="symbol">▯</span><h3>Android</h3><p>Instale o APK. Autorize a instalação pela fonte utilizada, se necessário.</p><a class="btn" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases/download/v2.0.1/PS2Store-Android.apk">↓ Baixar Android</a>
-            </article>
+      <section id="downloads" class="section downloads-section">
+        <div class="container">
+          <div class="section-heading center">
+            <span class="kicker">VERSÃO 2.0.1</span>
+            <h2>Escolha seu sistema.</h2>
+            <p>Downloads do aplicativo diretamente do GitHub.</p>
           </div>
-          <p class="release-note">Veja também todas as <a href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/releases">Releases oficiais ↗</a>.</p>
+          <div class="download-grid">
+          <article class="download-card">
+            <div class="platform" aria-hidden="true">⊞</div>
+            <div><h3>Windows</h3><p>Extraia o ZIP e execute OmegaPs2Store.exe. Mantenha todos os arquivos juntos.</p></div>
+            <a class="button primary" href="https://github.com/JulianoHOmega/OmegaPs2Store/releases/download/v2.0.1/PS2Store-Windows.zip">↓ Baixar Windows</a>
+          </article>
+          <article class="download-card">
+            <div class="platform linux" aria-hidden="true">⌘</div>
+            <div><h3>Linux</h3><p>Extraia o ZIP e execute o aplicativo ou use o instalador incluído, quando disponível.</p></div>
+            <a class="button primary" href="https://github.com/JulianoHOmega/OmegaPs2Store/releases/download/v2.0.1/PS2Store-Linux.zip">↓ Baixar Linux</a>
+          </article>
+          <article class="download-card">
+            <div class="platform" aria-hidden="true">▯</div>
+            <div><h3>Android</h3><p>Extraia o ZIP e instale o APK. Autorize a instalação pela fonte utilizada, se necessário.</p></div>
+            <a class="button primary" href="https://github.com/JulianoHOmega/OmegaPs2Store/releases/download/v2.0.1/PS2Store-Android-APK.zip">↓ Baixar Android</a>
+          </article>
+          </div>
+          <p class="download-note">Consulte também o <a href="https://github.com/JulianoHOmega/OmegaPs2Store">código-fonte</a> e todas as <a href="https://github.com/JulianoHOmega/OmegaPs2Store/releases">Releases oficiais ↗</a>.</p>
         </div>
       </section>
-      <section id="como-usar" class="wrap">
-        <div class="eyebrow">Simples assim</div>
-        <h2>Comece em três passos.</h2>
-        <div class="grid">
-          <article class="card">
-            <span class="symbol">01</span><h3>Baixe</h3><p>Escolha o pacote do seu sistema operacional.</p>
-          </article>
-          <article class="card">
-            <span class="symbol">02</span><h3>Pesquise</h3><p>Abra o aplicativo, digite o título e selecione Buscar.</p>
-          </article>
-          <article class="card">
-            <span class="symbol">03</span><h3>Encontre</h3><p>Consulte os resultados e acesse conteúdo que você tem autorização para baixar.</p>
-          </article>
+      <section id="como-usar" class="section container">
+        <div class="section-heading">
+          <span class="kicker">SIMPLES ASSIM</span>
+          <h2>Comece em três passos.</h2>
+        </div>
+        <div class="steps">
+          <article class="step"><span>01</span><h3>Baixe</h3><p>Escolha o pacote do seu sistema operacional.</p></article>
+          <article class="step"><span>02</span><h3>Pesquise</h3><p>Abra o aplicativo, digite o título e selecione Buscar.</p></article>
+          <article class="step"><span>03</span><h3>Encontre</h3><p>Consulte os resultados e acesse conteúdo que você tem autorização para baixar.</p></article>
         </div>
       </section>
-      <section id="projetos" class="band">
-        <div class="wrap">
-          <div class="eyebrow">Outros projetos</div>
+      <section id="projetos" class="section container">
+        <div class="section-heading">
+          <span class="kicker">OUTROS PROJETOS</span>
           <h2>Conheça também.</h2>
-          <div class="grid two">
-            <article class="card">
-              <span class="symbol">Ω</span><h3>OmegaSub</h3><p>Encontre legendas em português brasileiro para filmes e séries.</p><a href="https://omegasub.github.io/">Visitar OmegaSub ↗</a>
-            </article>
-            <article class="card">
-              <span class="symbol">Ω</span><h3>OmegaCollection</h3><p>Organize suas coleções pessoais em um aplicativo offline.</p><a href="https://omegacollection.github.io/">Visitar OmegaCollection ↗</a>
-            </article>
-          </div>
         </div>
+        <article class="project-card">
+          <div class="omega" aria-hidden="true">Ω</div>
+          <div><h3>OmegaSub</h3><p>Encontre legendas em português brasileiro para filmes e séries.</p></div>
+          <a class="button secondary" href="https://omegasub.github.io/">Visitar OmegaSub ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="omega" aria-hidden="true">Ω</div>
+          <div><h3>OmegaCollection</h3><p>Crie e organize bancos de dados pessoais, coleções, inventários e registros em um aplicativo offline e personalizável.</p></div>
+          <a class="button secondary" href="https://omegacollection.github.io/">Visitar OmegaCollection ↗</a>
+        </article>
       </section>
-      <section class="wrap center">
-        <div class="eyebrow">Feito para fãs de PlayStation 2</div>
-        <h2>Pronto para experimentar?</h2><p>Conheça a PS2 Store e contribua com o projeto.</p>
-        <div class="buttons">
-          <a class="btn" href="#downloads">↓ Acessar downloads</a><a class="btn alt" href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile">Código-fonte ↗</a>
+      <section class="container final-cta">
+        <div>
+          <span class="kicker">FEITO PARA FÃS DE PLAYSTATION 2</span>
+          <h2>Pronto para experimentar?</h2>
+          <p>Conheça o OmegaPs2Store e contribua com o projeto.</p>
+        </div>
+        <div class="cta-downloads">
+          <a class="button primary" href="#downloads">↓ Acessar downloads</a>
+          <a class="button secondary" href="https://github.com/JulianoHOmega/OmegaPs2Store">Código-fonte ↗</a>
         </div>
       </section>
     </main>
     <footer>
-      <div class="wrap">
-        <a class="brand" href="#"><img src="assets/ps2store-logo.png" alt="">PS2 Store</a><p>Encontre. Redescubra. Jogue.</p>
-        <div class="links">
-          <a href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile">GitHub</a><a href="https://github.com/JulianoHOmega/PS2-Store-Desktop-Mobile/issues">Reportar problemas</a><a href="https://omegasub.github.io/">OmegaSub</a><a href="https://omegacollection.github.io/">OmegaCollection</a>
+      <div class="container footer-inner">
+        <div>
+          <a class="brand" href="#main"><span class="omega" aria-hidden="true">Ω</span><span>Omega<span class="red">Ps2Store</span></span></a>
+          <p>Encontre. Redescubra. Jogue.</p>
         </div>
-        <small>© <span id="year">2026</span> PS2 Store. Projeto independente, sem associação com a Sony. Respeite os direitos autorais e os termos das fontes externas.</small>
+        <div class="footer-links">
+          <a href="https://github.com/JulianoHOmega/OmegaPs2Store">GitHub</a>
+          <a href="https://github.com/JulianoHOmega/OmegaPs2Store/issues">Reportar problemas</a>
+          <a href="https://omegasub.github.io/">OmegaSub</a>
+          <a href="https://omegacollection.github.io/">OmegaCollection</a>
+        </div>
+      </div>
+      <div class="container legal">
+        © <span id="year">2026</span> OmegaPs2Store. Projeto independente, sem associação com a Sony. Respeite os direitos autorais e os termos das fontes externas.
       </div>
     </footer>
     <script defer src="script.js"></script>

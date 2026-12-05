@@ -1,4 +1,4 @@
-# PS2 Store — Site oficial
+# OmegaPs2Store — Site oficial
 
-Site estático de apresentação da PS2 Store.
+Site estático de apresentação do OmegaPs2Store.
 https://omegaps2store.github.io/
